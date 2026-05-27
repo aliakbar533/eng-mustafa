@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مشروع {{ eng.name_ar }}</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f0f5fb;font-family:'Segoe UI',Tahoma,sans-serif;min-height:100vh;padding:2rem 1rem}
+.top-bar{
+  background:linear-gradient(135deg,#0d2444,#1565c0);
+  border-radius:16px;padding:1rem 1.5rem;
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem;max-width:800px;margin-left:auto;margin-right:auto;
+  box-shadow:0 4px 20px rgba(13,36,68,0.2);
+}
+.top-bar .title{color:white;font-size:1rem;font-weight:600}
+.top-bar .back{color:#90caf9;font-size:0.8rem;text-decoration:none}
+.placeholder{
+  max-width:800px;margin:0 auto;
+  background:white;border-radius:16px;
+  border:2px dashed rgba(21,101,192,0.2);
+  padding:4rem 2rem;text-align:center;
+  color:#90a4ae;
+}
+.placeholder h2{color:#1565c0;margin-bottom:0.5rem;font-size:1.2rem}
+.placeholder p{font-size:0.85rem}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <span class="title">{{ eng.name_ar }} — {{ eng.title }}</span>
+  <a class="back" href="/">← الصفحة الرئيسية</a>
+</div>
+<div class="placeholder">
+  <h2>🏗️ قيد الإنشاء</h2>
+  <p>سيتم إضافة محتوى المشروع قريباً</p>
+</div>
+</body>
+</html>

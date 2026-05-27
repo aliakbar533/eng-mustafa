@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>باركود — {{ eng.name_ar }}</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#eef4fb;font-family:'Segoe UI',Tahoma,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:2rem}
+.card{background:white;border-radius:20px;box-shadow:0 4px 24px rgba(21,101,192,0.12);padding:2.5rem 2rem;text-align:center;max-width:320px;width:100%}
+h1{font-size:1.1rem;color:#0d2444;margin-bottom:0.2rem}
+p{font-size:0.78rem;color:#7a9cc0;margin-bottom:1.25rem}
+.qr-box{background:#f0f6ff;border-radius:14px;padding:1rem;border:1px solid rgba(21,101,192,0.1);margin-bottom:1.25rem;display:inline-block}
+.qr-box img{width:190px;height:190px;display:block}
+.url{font-size:0.7rem;color:#1565c0;word-break:break-all;margin-bottom:1.25rem;background:#f0f6ff;padding:6px 10px;border-radius:8px}
+.btn{display:inline-block;background:#1565c0;color:white;padding:0.55rem 1.25rem;border-radius:10px;text-decoration:none;font-size:0.82rem;font-weight:500;margin:0.25rem}
+.btn2{background:#f0f6ff;color:#1565c0;border:1px solid rgba(21,101,192,0.2);cursor:pointer}
+.note{font-size:0.65rem;color:#b0c4cc;margin-top:0.75rem}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>{{ eng.name_ar }}</h1>
+  <p>{{ eng.title }} — امسح الباركود</p>
+  <div class="qr-box">
+    <img src="/static/qr_static.png" alt="QR Code">
+  </div>
+  <div class="url">{{ page_url }}</div>
+  <button class="btn btn2" onclick="window.print()">طباعة</button>
+  <a class="btn" href="/qr">تحميل</a>
+  <p class="note">يمكن طباعة هذه الصفحة وتوزيعها على الحضور</p>
+</div>
+</body>
+</html>
